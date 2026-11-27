@@ -1,0 +1,4 @@
+.git-auto/
+*.exe
+*.save
+*.g++log.txt
